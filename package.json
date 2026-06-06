@@ -1,0 +1,36 @@
+{
+  "name": "react-state-management-comparison",
+  "description": "Comprehensive benchmark comparing React Context API, Zustand, and Redux Toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "context-version/naive",
+    "context-version/optimized",
+    "zustand-version",
+    "redux-version"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm install -w context-version/naive -w context-version/optimized -w zustand-version -w redux-version",
+    "dev": "echo 'Please run a specific version instead. Use: npm run dev:naive, dev:optimized, dev:zustand, or dev:redux'",
+    "dev:naive": "npm run dev -w context-version/naive",
+    "dev:optimized": "npm run dev -w context-version/optimized",
+    "dev:zustand": "npm run dev -w zustand-version",
+    "dev:redux": "npm run dev -w redux-version",
+    "build": "npm run build -w context-version/naive && npm run build -w context-version/optimized && npm run build -w zustand-version && npm run build -w redux-version",
+    "build:naive": "npm run build -w context-version/naive",
+    "build:optimized": "npm run build -w context-version/optimized",
+    "build:zustand": "npm run build -w zustand-version",
+    "build:redux": "npm run build -w redux-version"
+  },
+  "keywords": [
+    "react",
+    "state-management",
+    "context-api",
+    "zustand",
+    "redux",
+    "performance",
+    "benchmarking"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
